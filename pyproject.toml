@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campaign-allocation-agent"
+version = "0.1.0"
+description = "Deterministic marketing budget allocation engine with multimodal compliance review, tool-using narrative generation, and an independent evaluator."
+requires-python = ">=3.11"
+dependencies = [
+    "scipy>=1.11.0",
+    "numpy>=1.24.0",
+    "openai>=1.55",
+    "Pillow>=10.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

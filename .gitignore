@@ -1,0 +1,19 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Secrets & local LLM caches
+.env
+*.env
+!.env.example
+.llm_cache/
+
+# OS & archives
+.DS_Store
+*.zip
