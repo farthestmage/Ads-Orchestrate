@@ -1,0 +1,2831 @@
+[
+  {
+    "key": [
+      "case_52",
+      "ad_167",
+      "scope_191"
+    ],
+    "fingerprint": "0e350ba9f4b1c3872f726fdffc9cb6dddf7384f898f9123641e14eb16f29823b",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_167",
+      "ad-limit_704",
+      "case_52"
+    ],
+    "review_status": "approved_with_crop",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_52",
+      "ad_71",
+      "scope_191"
+    ],
+    "fingerprint": "89c029a7e3ea2f76a0198d503a0455e01146eddb9b0c56df8b2eb575616ff95e",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_71",
+      "ad-limit_703",
+      "case_52"
+    ],
+    "review_status": "approved_with_crop",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_61",
+      "ad_63",
+      "scope_1087"
+    ],
+    "fingerprint": "aba75cc08f75e5ef458ce6bf331a7fa0bad0ce634999b4af7e6c8fd5549f3315",
+    "as_of": "2026-09-17",
+    "source_ids": [
+      "ad_63",
+      "case_61"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_61",
+      "ad_64",
+      "scope_1087"
+    ],
+    "fingerprint": "677ada32cdf37551a33a49296c90d9d5d93bace121af127d0eef8625e06d836f",
+    "as_of": "2026-09-17",
+    "source_ids": [
+      "ad_64",
+      "case_61"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_64",
+      "ad_131",
+      "scope_1089"
+    ],
+    "fingerprint": "940dcf9f99f0c09d29abdaeba53dd0ef4371af1bbde448a8da0186f91ad5075a",
+    "as_of": "2026-08-27",
+    "source_ids": [
+      "ad_131",
+      "case_64"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_64",
+      "ad_132",
+      "scope_1089"
+    ],
+    "fingerprint": "f6a5a6a3d5abdc29eefaa27065b8158325fb4cda50c2089106d657f978db783a",
+    "as_of": "2026-08-27",
+    "source_ids": [
+      "ad_132",
+      "case_64"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_71",
+      "ad_200",
+      "scope_1094"
+    ],
+    "fingerprint": "3b63e00d04180e6ca89fec1df9bddb1dc5f66b35268e656b81077162ba446a14",
+    "as_of": "2026-07-16",
+    "source_ids": [
+      "ad_200",
+      "video-segment_555",
+      "video-segment_556",
+      "video-segment_557",
+      "ad-limit_819",
+      "case_71"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1978",
+        "start_ms": 400,
+        "end_ms": 4400,
+        "source_ids": [
+          "video-segment_555",
+          "video-segment_556",
+          "video-segment_557"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_71",
+      "ad_201",
+      "scope_1094"
+    ],
+    "fingerprint": "acbe988274e0bb9ccd6e2b64c60d01611d76e09e394555895594d70b97507719",
+    "as_of": "2026-07-16",
+    "source_ids": [
+      "ad_201",
+      "video-segment_558",
+      "video-segment_559",
+      "video-segment_560",
+      "ad-limit_820",
+      "case_71"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1979",
+        "start_ms": 31700,
+        "end_ms": 35800,
+        "source_ids": [
+          "video-segment_558",
+          "video-segment_559",
+          "video-segment_560"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_75",
+      "ad_54",
+      "scope_1102"
+    ],
+    "fingerprint": "cc93560069c6745f59230d79908d230eb451ec6dbfb4a76f488abc296a2703bf",
+    "as_of": "2026-01-15",
+    "source_ids": [
+      "ad_54",
+      "ad-limit_638",
+      "case_75"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_75",
+      "ad_55",
+      "scope_1102"
+    ],
+    "fingerprint": "07f96ba554ce102f046f5cd1c0437cbefabcc922d9e31dbc525a8dd65174f54b",
+    "as_of": "2026-01-15",
+    "source_ids": [
+      "ad_55",
+      "ad-limit_641",
+      "case_75"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_78",
+      "ad_218",
+      "scope_1104"
+    ],
+    "fingerprint": "a21545114337c9fc324f7beb41df222d4ba55ac879750382a88f7bfba3c0b156",
+    "as_of": "2026-09-25",
+    "source_ids": [
+      "ad_218",
+      "ad-limit_928",
+      "case_78"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_78",
+      "ad_219",
+      "scope_1104"
+    ],
+    "fingerprint": "b70bb2c81e218af93c127893fbab49a23a87bed7847f154bb8649903a6f5dde7",
+    "as_of": "2026-09-25",
+    "source_ids": [
+      "ad_219",
+      "ad-limit_927",
+      "case_78"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_86",
+      "ad_208",
+      "scope_1106"
+    ],
+    "fingerprint": "d5f3dc63eca61f9f80bcd7d325c5e88a4c047ff42da2c98fcaa7a107fe4a2cf9",
+    "as_of": "2026-05-07",
+    "source_ids": [
+      "ad_208",
+      "video-segment_606",
+      "video-segment_607",
+      "video-segment_608",
+      "ad-limit_867",
+      "case_86"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1995",
+        "start_ms": 0,
+        "end_ms": 3100,
+        "source_ids": [
+          "video-segment_606",
+          "video-segment_607",
+          "video-segment_608"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_86",
+      "ad_209",
+      "scope_1106"
+    ],
+    "fingerprint": "9789a0283f8b20b1f4f434bc84ceee2fd03c77ac4250c3513ae99907e8a9731e",
+    "as_of": "2026-05-07",
+    "source_ids": [
+      "ad_209",
+      "video-segment_603",
+      "video-segment_604",
+      "video-segment_605",
+      "ad-limit_868",
+      "case_86"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1996",
+        "start_ms": 0,
+        "end_ms": 3100,
+        "source_ids": [
+          "video-segment_603",
+          "video-segment_604",
+          "video-segment_605"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_93",
+      "ad_214",
+      "scope_1108"
+    ],
+    "fingerprint": "15837c195c75cf98f91964493d45a16081487473c0882de031dbd8c2c5f5a74d",
+    "as_of": "2026-11-06",
+    "source_ids": [
+      "ad_214",
+      "ad-limit_903",
+      "case_93"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_93",
+      "ad_215",
+      "scope_1108"
+    ],
+    "fingerprint": "18157f33a015dc3c52923abab0ce742fabedc22a522276e71fced09de230cb62",
+    "as_of": "2026-11-06",
+    "source_ids": [
+      "ad_215",
+      "ad-limit_904",
+      "case_93"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_101",
+      "ad_101",
+      "scope_1113"
+    ],
+    "fingerprint": "c5ea124b3fe35d9cc3486aaa1e25d1b4c6341077ab4ee5d68091b73852b76db9",
+    "as_of": "2026-07-24",
+    "source_ids": [
+      "ad_101",
+      "ad-limit_653",
+      "case_101"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_101",
+      "ad_102",
+      "scope_1113"
+    ],
+    "fingerprint": "a1d445aabd821fa66d56c6a551d97143aa9aeb79b3ff63c8e6660120ec3678cf",
+    "as_of": "2026-07-24",
+    "source_ids": [
+      "ad_102",
+      "ad-limit_650",
+      "case_101"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_103",
+      "ad_54",
+      "scope_1115"
+    ],
+    "fingerprint": "5cd7122d3eaae7dc72dd1cf632b3a83a6565b11dbcb374787525e65a8eecdd2d",
+    "as_of": "2026-01-15",
+    "source_ids": [
+      "ad_54",
+      "ad-limit_647",
+      "case_103"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_103",
+      "ad_55",
+      "scope_1115"
+    ],
+    "fingerprint": "697ce8828e59a4e4108742f7debc446744492fbac223206dfedf06db7c206db7",
+    "as_of": "2026-01-15",
+    "source_ids": [
+      "ad_55",
+      "ad-limit_644",
+      "case_103"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_126",
+      "ad_198",
+      "scope_1120"
+    ],
+    "fingerprint": "3e507d1c8b270d7ce42fffcb1ecc194f18fe5038086b3b5428286e48d40e17b5",
+    "as_of": "2026-02-06",
+    "source_ids": [
+      "ad_198",
+      "video-segment_543",
+      "video-segment_544",
+      "video-segment_545",
+      "ad-limit_808",
+      "case_126"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2016",
+        "start_ms": 6300,
+        "end_ms": 11500,
+        "source_ids": [
+          "video-segment_543",
+          "video-segment_544",
+          "video-segment_545"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_126",
+      "ad_199",
+      "scope_1120"
+    ],
+    "fingerprint": "abbb3c4df0f0e6897ba5496a01469acd87c8c6e68fecfe6f5a89f5ca36c4fd5c",
+    "as_of": "2026-02-06",
+    "source_ids": [
+      "ad_199",
+      "video-segment_546",
+      "video-segment_547",
+      "video-segment_548",
+      "ad-limit_807",
+      "case_126"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2015",
+        "start_ms": 0,
+        "end_ms": 5200,
+        "source_ids": [
+          "video-segment_546",
+          "video-segment_547",
+          "video-segment_548"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_127",
+      "ad_196",
+      "scope_1122"
+    ],
+    "fingerprint": "3fc298d75daf089e43c67321ee14ce260296bb9fb9b0a0b036969ab379940400",
+    "as_of": "2026-03-13",
+    "source_ids": [
+      "ad_196",
+      "video-segment_531",
+      "video-segment_532",
+      "video-segment_533",
+      "ad-limit_795",
+      "case_127"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2018",
+        "start_ms": 1700,
+        "end_ms": 5400,
+        "source_ids": [
+          "video-segment_531",
+          "video-segment_532",
+          "video-segment_533"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_127",
+      "ad_197",
+      "scope_1122"
+    ],
+    "fingerprint": "50972fc8eefefa81f62b6db41c53fe12168eb44d327ea0a5bbc9d17a6984ecf8",
+    "as_of": "2026-03-13",
+    "source_ids": [
+      "ad_197",
+      "video-segment_534",
+      "video-segment_535",
+      "video-segment_536",
+      "ad-limit_796",
+      "case_127"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2019",
+        "start_ms": 7200,
+        "end_ms": 11600,
+        "source_ids": [
+          "video-segment_534",
+          "video-segment_535",
+          "video-segment_536"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_132",
+      "ad_09",
+      "scope_1127"
+    ],
+    "fingerprint": "6ff1f4e7267bfdfd175f4fc28c613b47e045821ccaa3306ce7977e93dc6ae28f",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_09",
+      "case_132"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_132",
+      "ad_11",
+      "scope_1127"
+    ],
+    "fingerprint": "2c4fc24f616e0daf7d87955565be2396bda255a1fe728441cf0e53aca15ef9f0",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_11",
+      "case_132"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_138",
+      "ad_21",
+      "scope_295"
+    ],
+    "fingerprint": "725fc1f5ec994a650f96e15a600ddb55306689034aa55dd4ba86212edf10149d",
+    "as_of": "2026-12-09",
+    "source_ids": [
+      "ad_21",
+      "ad-limit_22",
+      "case_138"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_157",
+      "ad_97",
+      "scope_1141"
+    ],
+    "fingerprint": "28efe3eabba39262767e5d108c5ff8d5b91dda9c8cf9102480b51a6e983e5122",
+    "as_of": "2026-10-16",
+    "source_ids": [
+      "ad_97",
+      "case_157"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_157",
+      "ad_98",
+      "scope_1141"
+    ],
+    "fingerprint": "d98bd24ba48e36a79ccd128d37880c63bbf3784c77b3f7325f9cc34bc6c6b7ac",
+    "as_of": "2026-10-16",
+    "source_ids": [
+      "ad_98",
+      "case_157"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_162",
+      "ad_75",
+      "scope_1146"
+    ],
+    "fingerprint": "95a7b0b362a0c03541aad1b344f0fee7f29cd668608fadb1963ccf1d5323c9e0",
+    "as_of": "2026-04-24",
+    "source_ids": [
+      "ad_75",
+      "ad-limit_686",
+      "case_162"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_162",
+      "ad_76",
+      "scope_1146"
+    ],
+    "fingerprint": "fe2dadc8dd9efb900e7b2bedfcac1b4e0eace71b537833c6d3a7270cedc16ba4",
+    "as_of": "2026-04-24",
+    "source_ids": [
+      "ad_76",
+      "ad-limit_689",
+      "case_162"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_171",
+      "ad_67",
+      "scope_1151"
+    ],
+    "fingerprint": "46215e89c72ed1e755e6fc91ba1f07c94dae121c7095bb2f0f6bd7a13391a109",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_67",
+      "case_171"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_171",
+      "ad_68",
+      "scope_1151"
+    ],
+    "fingerprint": "d077053a90b9aff0fbcfc946fd1e509aa7c56842336a3f589d9839be3e3d9662",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_68",
+      "case_171"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_188",
+      "ad_33",
+      "scope_1156"
+    ],
+    "fingerprint": "8e58e998482057574aef34a6578a6c6c38bdc93ef1b123c1bac237f916d3c53a",
+    "as_of": "2026-05-15",
+    "source_ids": [
+      "ad_33",
+      "ad-limit_665",
+      "case_188"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_188",
+      "ad_34",
+      "scope_1156"
+    ],
+    "fingerprint": "938e486a663dece2df0bed778c8e23a60f65887742e79443607e4babb0cc6be7",
+    "as_of": "2026-05-15",
+    "source_ids": [
+      "ad_34",
+      "ad-limit_662",
+      "case_188"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_192",
+      "ad_200",
+      "scope_1161"
+    ],
+    "fingerprint": "1b2b9a99531160cad06ec1599ce073c78a0cd83552c82674819325beeaf42d7a",
+    "as_of": "2026-07-16",
+    "source_ids": [
+      "ad_200",
+      "video-segment_564",
+      "video-segment_565",
+      "video-segment_566",
+      "ad-limit_825",
+      "case_192"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2072",
+        "start_ms": 400,
+        "end_ms": 4400,
+        "source_ids": [
+          "video-segment_564",
+          "video-segment_565",
+          "video-segment_566"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_192",
+      "ad_201",
+      "scope_1161"
+    ],
+    "fingerprint": "513cbd62274a859f2bc21365439b88d325cfed0ee1940dec21a072acd2f0895b",
+    "as_of": "2026-07-16",
+    "source_ids": [
+      "ad_201",
+      "video-segment_561",
+      "video-segment_562",
+      "video-segment_563",
+      "ad-limit_826",
+      "case_192"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2073",
+        "start_ms": 31700,
+        "end_ms": 35800,
+        "source_ids": [
+          "video-segment_561",
+          "video-segment_562",
+          "video-segment_563"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_216",
+      "ad_194",
+      "scope_1169"
+    ],
+    "fingerprint": "cc5083ea868c7b7de334148a25bab9377307ff6c90a2f8c79929832d4f028761",
+    "as_of": "2026-03-26",
+    "source_ids": [
+      "ad_194",
+      "video-segment_519",
+      "video-segment_520",
+      "video-segment_521",
+      "ad-limit_784",
+      "case_216"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2084",
+        "start_ms": 7800,
+        "end_ms": 12000,
+        "source_ids": [
+          "video-segment_519",
+          "video-segment_520",
+          "video-segment_521"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_216",
+      "ad_195",
+      "scope_1169"
+    ],
+    "fingerprint": "af9f29dd1909fd0faba1e9c8d51316668dde343c0b5b70640cbaa74de41b327b",
+    "as_of": "2026-03-26",
+    "source_ids": [
+      "ad_195",
+      "video-segment_522",
+      "video-segment_523",
+      "video-segment_524",
+      "ad-limit_783",
+      "case_216"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2083",
+        "start_ms": 0,
+        "end_ms": 5200,
+        "source_ids": [
+          "video-segment_522",
+          "video-segment_523",
+          "video-segment_524"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_228",
+      "ad_198",
+      "scope_1174"
+    ],
+    "fingerprint": "ea8f874021dc3e1d5ade3aee766182a858b21b93ba34751260c8cc905bb8090e",
+    "as_of": "2026-02-06",
+    "source_ids": [
+      "ad_198",
+      "video-segment_549",
+      "video-segment_550",
+      "video-segment_551",
+      "ad-limit_814",
+      "case_228"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2091",
+        "start_ms": 6300,
+        "end_ms": 11500,
+        "source_ids": [
+          "video-segment_549",
+          "video-segment_550",
+          "video-segment_551"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_228",
+      "ad_199",
+      "scope_1174"
+    ],
+    "fingerprint": "c5ed9a1dd6ac46eaac46093ce2bd111dd4ab28ebb8ac857c05f25ed95259463a",
+    "as_of": "2026-02-06",
+    "source_ids": [
+      "ad_199",
+      "video-segment_552",
+      "video-segment_553",
+      "video-segment_554",
+      "ad-limit_813",
+      "case_228"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2090",
+        "start_ms": 0,
+        "end_ms": 5200,
+        "source_ids": [
+          "video-segment_552",
+          "video-segment_553",
+          "video-segment_554"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_236",
+      "ad_12",
+      "scope_1179"
+    ],
+    "fingerprint": "065b085fd5a08e49c55c2fb96cb858e34b5d395e8cc4a2eca305c8946ba8e5d2",
+    "as_of": "2026-06-04",
+    "source_ids": [
+      "ad_12",
+      "ad-limit_629",
+      "case_236"
+    ],
+    "review_status": "unverified",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_236",
+      "ad_13",
+      "scope_1179"
+    ],
+    "fingerprint": "b483d803ce1b2a316e4a12e8fd1d186662e4f30af9e1e753cb458f44824d15ea",
+    "as_of": "2026-06-04",
+    "source_ids": [
+      "ad_13",
+      "video-segment_449",
+      "video-segment_450",
+      "video-segment_451",
+      "video-segment_475",
+      "ad-limit_626",
+      "case_236"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2097",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_449",
+          "video-segment_450",
+          "video-segment_451",
+          "video-segment_475"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_237",
+      "ad_21",
+      "scope_1181"
+    ],
+    "fingerprint": "486e3e1571579e15dc422acab2893099506e9a9d28b1e81f90e5cf61225a086b",
+    "as_of": "2026-12-11",
+    "source_ids": [
+      "ad_21",
+      "video-segment_452",
+      "video-segment_453",
+      "video-segment_454",
+      "video-segment_476",
+      "ad-limit_677",
+      "case_237"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2100",
+        "start_ms": 0,
+        "end_ms": 6059,
+        "source_ids": [
+          "video-segment_452",
+          "video-segment_453",
+          "video-segment_454",
+          "video-segment_476"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_237",
+      "ad_23",
+      "scope_1181"
+    ],
+    "fingerprint": "0f7591e18e3a6e29316fa6c63edfcccfde235b143b3515ba04c3194d942999dc",
+    "as_of": "2026-12-11",
+    "source_ids": [
+      "ad_23",
+      "video-segment_455",
+      "video-segment_456",
+      "video-segment_477",
+      "ad-limit_674",
+      "case_237"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2101",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_455",
+          "video-segment_456",
+          "video-segment_477"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_241",
+      "ad_210",
+      "scope_1186"
+    ],
+    "fingerprint": "a69ba1162cd1b208d7dc6e8968913e29cc26e90bf5f6bff4f454dfa299891a1e",
+    "as_of": "2026-02-20",
+    "source_ids": [
+      "ad_210",
+      "ad-limit_880",
+      "case_241"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_241",
+      "ad_211",
+      "scope_1186"
+    ],
+    "fingerprint": "fb0cadd9619e9b07cdcf069f3a5e9884a500e4ad8b945b12829a8318af1f189c",
+    "as_of": "2026-02-20",
+    "source_ids": [
+      "ad_211",
+      "ad-limit_879",
+      "case_241"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_242",
+      "ad_97",
+      "scope_1188"
+    ],
+    "fingerprint": "fe1f5a4aee2b909cd00031819e3b9f99d6ad05e379bd5b55ae88ca7e532cd2e2",
+    "as_of": "2026-10-16",
+    "source_ids": [
+      "ad_97",
+      "case_242"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_242",
+      "ad_98",
+      "scope_1188"
+    ],
+    "fingerprint": "f965e0a8f9828f6529de38b0b040b20d45c3fcbb0a0eecec25fac1b44be0dbc7",
+    "as_of": "2026-10-16",
+    "source_ids": [
+      "ad_98",
+      "case_242"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_246",
+      "ad_206",
+      "scope_1190"
+    ],
+    "fingerprint": "0148247793153aaf7d57011d76ddb05676146b5deabdfc393db18e1af80fb519",
+    "as_of": "2026-10-08",
+    "source_ids": [
+      "ad_206",
+      "video-segment_594",
+      "video-segment_595",
+      "video-segment_596",
+      "ad-limit_855",
+      "case_246"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2113",
+        "start_ms": 0,
+        "end_ms": 2900,
+        "source_ids": [
+          "video-segment_594",
+          "video-segment_595",
+          "video-segment_596"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_246",
+      "ad_207",
+      "scope_1190"
+    ],
+    "fingerprint": "783507d6c8c2ace01e3fa0c9bb4c106869f14121d12624b04afb927b593c9ab1",
+    "as_of": "2026-10-08",
+    "source_ids": [
+      "ad_207",
+      "video-segment_591",
+      "video-segment_592",
+      "video-segment_593",
+      "ad-limit_856",
+      "case_246"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2114",
+        "start_ms": 0,
+        "end_ms": 3000,
+        "source_ids": [
+          "video-segment_591",
+          "video-segment_592",
+          "video-segment_593"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_249",
+      "ad_192",
+      "scope_792"
+    ],
+    "fingerprint": "29ceafc99c8341a6a10908ce0807fa8fd6c3884cf164efd970b5a848a9a3300e",
+    "as_of": "2026-06-05",
+    "source_ids": [
+      "ad_192",
+      "video-segment_507",
+      "video-segment_508",
+      "video-segment_509",
+      "ad-limit_771",
+      "case_249"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1531",
+        "start_ms": 0,
+        "end_ms": 3900,
+        "source_ids": [
+          "video-segment_507",
+          "video-segment_508",
+          "video-segment_509"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_249",
+      "ad_193",
+      "scope_792"
+    ],
+    "fingerprint": "de65f43ab813f14e0c2e2183f4cea235b8f6534f6096d0f75347d088aed394d4",
+    "as_of": "2026-06-05",
+    "source_ids": [
+      "ad_193",
+      "video-segment_510",
+      "video-segment_511",
+      "video-segment_512",
+      "ad-limit_772",
+      "case_249"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1532",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_510",
+          "video-segment_511",
+          "video-segment_512"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_257",
+      "ad_63",
+      "scope_1192"
+    ],
+    "fingerprint": "c6e9463dae9dc885ff63e473e8728075c3f1b2e486b826b4e7f52f8eca7d0bc4",
+    "as_of": "2026-09-17",
+    "source_ids": [
+      "ad_63",
+      "case_257"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_257",
+      "ad_64",
+      "scope_1192"
+    ],
+    "fingerprint": "06225430cb3b28b9c53d2333ea7f5acac880577ec5687ef5905d1ec15a00f8c9",
+    "as_of": "2026-09-17",
+    "source_ids": [
+      "ad_64",
+      "case_257"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_267",
+      "ad_46",
+      "scope_1194"
+    ],
+    "fingerprint": "9e13b92907b41ad90ae714c8bbfd871e8a8f90b6053f3672850390ac503b7c45",
+    "as_of": "2026-08-21",
+    "source_ids": [
+      "ad_46",
+      "case_267"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_267",
+      "ad_47",
+      "scope_1194"
+    ],
+    "fingerprint": "93415eca5cbc4cac1862ae1244c56e11080854f6c24feec76c211bd13ffbbde9",
+    "as_of": "2026-08-21",
+    "source_ids": [
+      "ad_47",
+      "case_267"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_268",
+      "ad_202",
+      "scope_1196"
+    ],
+    "fingerprint": "7d000a6724e998a6ee91e1fb6b9b862e95a0c9151f809cf15e9d3741673dd646",
+    "as_of": "2026-11-13",
+    "source_ids": [
+      "ad_202",
+      "video-segment_570",
+      "video-segment_571",
+      "video-segment_572",
+      "ad-limit_831",
+      "case_268"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2122",
+        "start_ms": 2700,
+        "end_ms": 6200,
+        "source_ids": [
+          "video-segment_570",
+          "video-segment_571",
+          "video-segment_572"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_268",
+      "ad_203",
+      "scope_1196"
+    ],
+    "fingerprint": "9b8c1e6950cc0a0070440ec1c56d84ad46921e55a16ceacd186fe8134d874995",
+    "as_of": "2026-11-13",
+    "source_ids": [
+      "ad_203",
+      "video-segment_567",
+      "video-segment_568",
+      "video-segment_569",
+      "ad-limit_832",
+      "case_268"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2123",
+        "start_ms": 8700,
+        "end_ms": 11600,
+        "source_ids": [
+          "video-segment_567",
+          "video-segment_568",
+          "video-segment_569"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_276",
+      "ad_46",
+      "scope_1204"
+    ],
+    "fingerprint": "c5e2d3301e219c6b66186bfc5ff28cf7f34249458a80c88520012c8ae0edd2be",
+    "as_of": "2026-08-21",
+    "source_ids": [
+      "ad_46",
+      "case_276"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_276",
+      "ad_47",
+      "scope_1204"
+    ],
+    "fingerprint": "dc3886c3d31f496564a98bf12e4efc5363547dc6e96732f00d32d1f082e61834",
+    "as_of": "2026-08-21",
+    "source_ids": [
+      "ad_47",
+      "case_276"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_303",
+      "ad_33",
+      "scope_1225"
+    ],
+    "fingerprint": "9db233a968b5008c547086f434fabd97ca9f4fb8f79df2c267256a13391ef16d",
+    "as_of": "2026-05-15",
+    "source_ids": [
+      "ad_33",
+      "ad-limit_668",
+      "case_303"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_303",
+      "ad_34",
+      "scope_1225"
+    ],
+    "fingerprint": "fcf1bcc683cc48c7b4c1ee501b78516f36c0cbf9dae3f72b57717f360eb45825",
+    "as_of": "2026-05-15",
+    "source_ids": [
+      "ad_34",
+      "ad-limit_671",
+      "case_303"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_304",
+      "ad_123",
+      "scope_1227"
+    ],
+    "fingerprint": "a6ea7e829b533fb2debb06a905977ab55fff8f494b94ea6d9733b240e171c7e9",
+    "as_of": "2026-06-19",
+    "source_ids": [
+      "ad_123",
+      "case_304"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_304",
+      "ad_124",
+      "scope_1227"
+    ],
+    "fingerprint": "4ed43ea643251b3f33d380d5de26ee51fb525620c9c7ce18cc48f05b3d92f9af",
+    "as_of": "2026-06-19",
+    "source_ids": [
+      "ad_124",
+      "case_304"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_305",
+      "ad_212",
+      "scope_1229"
+    ],
+    "fingerprint": "4c5ac8299ea3cc3ba9feefa8ad6d0c1762027866aefe986d98c417ea167c8e48",
+    "as_of": "2026-01-29",
+    "source_ids": [
+      "ad_212",
+      "ad-limit_892",
+      "case_305"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_305",
+      "ad_213",
+      "scope_1229"
+    ],
+    "fingerprint": "2e5fd691cbbc20b0b78d7f2f6cef0b195fda7b2ebad9c19d3cfe9e199ede4d97",
+    "as_of": "2026-01-29",
+    "source_ids": [
+      "ad_213",
+      "ad-limit_891",
+      "case_305"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_326",
+      "ad_58",
+      "scope_1240"
+    ],
+    "fingerprint": "3d0020c94d5a48927396d839cefcc9c7f64eebd5faee64784b975b6b4f5cc1ea",
+    "as_of": "2026-04-09",
+    "source_ids": [
+      "ad_58",
+      "case_326"
+    ],
+    "review_status": "unverified",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_326",
+      "ad_61",
+      "scope_1240"
+    ],
+    "fingerprint": "6bdc0698ed1be654aa6cf96c1246a1501155986d02276ee9cf9cee5917ba4dc1",
+    "as_of": "2026-04-09",
+    "source_ids": [
+      "ad_61",
+      "case_326"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_376",
+      "ad_204",
+      "scope_1263"
+    ],
+    "fingerprint": "59d776db730b7d0c0f379b3ad1d39bb0eb58bbbbec5ff9ce4851aaa57591d6f2",
+    "as_of": "2026-10-23",
+    "source_ids": [
+      "ad_204",
+      "video-segment_579",
+      "video-segment_580",
+      "video-segment_581",
+      "ad-limit_844",
+      "case_376"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2213",
+        "start_ms": 20700,
+        "end_ms": 24500,
+        "source_ids": [
+          "video-segment_579",
+          "video-segment_580",
+          "video-segment_581"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_376",
+      "ad_205",
+      "scope_1263"
+    ],
+    "fingerprint": "6ca91765c22a59cbc91f962eb1465e8bf969c23807eece6f290244786dad6a66",
+    "as_of": "2026-10-23",
+    "source_ids": [
+      "ad_205",
+      "video-segment_582",
+      "video-segment_583",
+      "video-segment_584",
+      "ad-limit_843",
+      "case_376"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2212",
+        "start_ms": 21000,
+        "end_ms": 25800,
+        "source_ids": [
+          "video-segment_582",
+          "video-segment_583",
+          "video-segment_584"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_379",
+      "ad_206",
+      "scope_1268"
+    ],
+    "fingerprint": "8ed5b249c8210c094b255a5e384ab5395877376fb641fa13bb1abf6e7bb43231",
+    "as_of": "2026-10-08",
+    "source_ids": [
+      "ad_206",
+      "video-segment_597",
+      "video-segment_598",
+      "video-segment_599",
+      "ad-limit_861",
+      "case_379"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2219",
+        "start_ms": 0,
+        "end_ms": 2900,
+        "source_ids": [
+          "video-segment_597",
+          "video-segment_598",
+          "video-segment_599"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_379",
+      "ad_207",
+      "scope_1268"
+    ],
+    "fingerprint": "facaef39235e9433e9f0526f56886d60c2e742b38052fbc64c49faf840771836",
+    "as_of": "2026-10-08",
+    "source_ids": [
+      "ad_207",
+      "video-segment_600",
+      "video-segment_601",
+      "video-segment_602",
+      "ad-limit_862",
+      "case_379"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2220",
+        "start_ms": 0,
+        "end_ms": 3000,
+        "source_ids": [
+          "video-segment_600",
+          "video-segment_601",
+          "video-segment_602"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_388",
+      "ad_216",
+      "scope_1273"
+    ],
+    "fingerprint": "21393c1cf3adf571a69ecbc31006991ad566ef0a8ab95bb5af4811a03a91bc3e",
+    "as_of": "2026-11-19",
+    "source_ids": [
+      "ad_216",
+      "ad-limit_915",
+      "case_388"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_388",
+      "ad_217",
+      "scope_1273"
+    ],
+    "fingerprint": "6c856866424889ca0885421023fee1fc47ee3b7f2814f24adf74efbdcdaeef31",
+    "as_of": "2026-11-19",
+    "source_ids": [
+      "ad_217",
+      "ad-limit_916",
+      "case_388"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_391",
+      "ad_220",
+      "scope_1275"
+    ],
+    "fingerprint": "19a8eeb398182df1044026b57d2bd941580c9f8753c2c5d6c2fdac899771417b",
+    "as_of": "2026-07-03",
+    "source_ids": [
+      "ad_220",
+      "video-segment_618",
+      "video-segment_619",
+      "video-segment_620",
+      "ad-limit_940",
+      "case_391"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2230",
+        "start_ms": 4900,
+        "end_ms": 10500,
+        "source_ids": [
+          "video-segment_618",
+          "video-segment_619",
+          "video-segment_620"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_391",
+      "ad_221",
+      "scope_1275"
+    ],
+    "fingerprint": "572d4f40b42dd50d8f9a480fddf9236204aadae73fff7abd36a14f5727dcb76c",
+    "as_of": "2026-07-03",
+    "source_ids": [
+      "ad_221",
+      "video-segment_615",
+      "video-segment_616",
+      "video-segment_617",
+      "ad-limit_939",
+      "case_391"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2229",
+        "start_ms": 4900,
+        "end_ms": 10500,
+        "source_ids": [
+          "video-segment_615",
+          "video-segment_616",
+          "video-segment_617"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_394",
+      "ad_192",
+      "scope_896"
+    ],
+    "fingerprint": "ae2bd6fda8b2bb0c391539a6176da17d286119f629c434aa8773810b860e7415",
+    "as_of": "2026-06-05",
+    "source_ids": [
+      "ad_192",
+      "video-segment_516",
+      "video-segment_517",
+      "video-segment_518",
+      "ad-limit_777",
+      "case_394"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1689",
+        "start_ms": 0,
+        "end_ms": 3900,
+        "source_ids": [
+          "video-segment_516",
+          "video-segment_517",
+          "video-segment_518"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_394",
+      "ad_193",
+      "scope_896"
+    ],
+    "fingerprint": "d4952e8e82245dd59c7e3c4daac87ad7a792825252a6c8cbb4997e9bd5f3bf13",
+    "as_of": "2026-06-05",
+    "source_ids": [
+      "ad_193",
+      "video-segment_513",
+      "video-segment_514",
+      "video-segment_515",
+      "ad-limit_778",
+      "case_394"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_1690",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_513",
+          "video-segment_514",
+          "video-segment_515"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_397",
+      "ad_208",
+      "scope_1277"
+    ],
+    "fingerprint": "0e7b633d0d33013ff6097f7531d4b2bd485df3ab9bff09b07794f4f4c4b24e30",
+    "as_of": "2026-05-07",
+    "source_ids": [
+      "ad_208",
+      "video-segment_609",
+      "video-segment_610",
+      "video-segment_611",
+      "ad-limit_873",
+      "case_397"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2232",
+        "start_ms": 0,
+        "end_ms": 3100,
+        "source_ids": [
+          "video-segment_609",
+          "video-segment_610",
+          "video-segment_611"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_397",
+      "ad_209",
+      "scope_1277"
+    ],
+    "fingerprint": "d481e1641bdb122d0cf0226ad2af96040f6ef7f3dbf5896b03d30ddd9300359f",
+    "as_of": "2026-05-07",
+    "source_ids": [
+      "ad_209",
+      "video-segment_612",
+      "video-segment_613",
+      "video-segment_614",
+      "ad-limit_874",
+      "case_397"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2233",
+        "start_ms": 0,
+        "end_ms": 3100,
+        "source_ids": [
+          "video-segment_612",
+          "video-segment_613",
+          "video-segment_614"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_407",
+      "ad_50",
+      "scope_1279"
+    ],
+    "fingerprint": "3697a69cf69e7083ee4f7d6262fa8c0753844d14071c22f080f8bbb2bf487114",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_50",
+      "case_407"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_407",
+      "ad_51",
+      "scope_1279"
+    ],
+    "fingerprint": "02ee04b51ec188bcd5383bc8de809d6af9135c2d1f57673e90b16fedc3d0f14e",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_51",
+      "case_407"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_409",
+      "ad_212",
+      "scope_1281"
+    ],
+    "fingerprint": "7f5ee79038cfd244d8aff01fa6bc38e67a8a6ba1681780310c82a1fc5749bd10",
+    "as_of": "2026-01-29",
+    "source_ids": [
+      "ad_212",
+      "ad-limit_898",
+      "case_409"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_409",
+      "ad_213",
+      "scope_1281"
+    ],
+    "fingerprint": "e73af3e89f5467d773226fa5d3712948f37888a595bf40a2c30599172e6b7315",
+    "as_of": "2026-01-29",
+    "source_ids": [
+      "ad_213",
+      "ad-limit_897",
+      "case_409"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_426",
+      "ad_21",
+      "scope_297"
+    ],
+    "fingerprint": "d84d7b3bbf13f1f11b9491a01800a4dcab81b5a461215e61471c2b2ae4602acc",
+    "as_of": "2026-12-09",
+    "source_ids": [
+      "ad_21",
+      "ad-limit_25",
+      "case_426"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_426",
+      "ad_23",
+      "scope_297"
+    ],
+    "fingerprint": "5b9e6cb49763be78b81ebdaf07eb276fe168598ad5d29363a5070f3e6dbe9c33",
+    "as_of": "2026-12-09",
+    "source_ids": [
+      "ad_23",
+      "case_426"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_426",
+      "ad_23",
+      "scope_298"
+    ],
+    "fingerprint": "7ddaa38739eb599b6a3d945ca20bc7901acb64c4855354e0d6c4a50a0470b15d",
+    "as_of": "2026-12-09",
+    "source_ids": [
+      "ad_23",
+      "case_426"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_433",
+      "ad_24",
+      "scope_253"
+    ],
+    "fingerprint": "3370171f6437e56e8dfdfe0a3bd9853946ef18a63fbc099673d8a8d9144100d8",
+    "as_of": "2026-02-22",
+    "source_ids": [
+      "ad_24",
+      "ad-limit_698",
+      "case_433"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_435",
+      "ad_220",
+      "scope_1289"
+    ],
+    "fingerprint": "100d5fc03d7bebe45b2f20f362693ea9e7397c97003597520bdda47d49af8605",
+    "as_of": "2026-07-03",
+    "source_ids": [
+      "ad_220",
+      "video-segment_624",
+      "video-segment_625",
+      "video-segment_626",
+      "ad-limit_946",
+      "case_435"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2250",
+        "start_ms": 4900,
+        "end_ms": 10500,
+        "source_ids": [
+          "video-segment_624",
+          "video-segment_625",
+          "video-segment_626"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_435",
+      "ad_221",
+      "scope_1289"
+    ],
+    "fingerprint": "56ff0767b8fc335cd620e28c0bc9318de4775b7dba64b77eb3474a900a083ef8",
+    "as_of": "2026-07-03",
+    "source_ids": [
+      "ad_221",
+      "video-segment_621",
+      "video-segment_622",
+      "video-segment_623",
+      "ad-limit_945",
+      "case_435"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2249",
+        "start_ms": 4900,
+        "end_ms": 10500,
+        "source_ids": [
+          "video-segment_621",
+          "video-segment_622",
+          "video-segment_623"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_451",
+      "ad_50",
+      "scope_1294"
+    ],
+    "fingerprint": "6ada79ce41d1c8b8f6c31b8312df067405b84821e5386867c283e24fa61cdc73",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_50",
+      "case_451"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_451",
+      "ad_51",
+      "scope_1294"
+    ],
+    "fingerprint": "a3e90d5402226dcecaff52836a1327dfe2436d19bea3589c5c99e4e4539be9e8",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_51",
+      "case_451"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_452",
+      "ad_71",
+      "scope_1296"
+    ],
+    "fingerprint": "e96395208c8a13a56e27222f4f4bb1d910df958c23563f4b0e1648a598b6a5e0",
+    "as_of": "2026-05-21",
+    "source_ids": [
+      "ad_71",
+      "case_452"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_452",
+      "ad_72",
+      "scope_1297"
+    ],
+    "fingerprint": "ff24196b3a2cb7ac39b84192047ad20a35048b1331970ec973b6140dcf180dcb",
+    "as_of": "2026-05-21",
+    "source_ids": [
+      "ad_72",
+      "case_452"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_454",
+      "ad_214",
+      "scope_1299"
+    ],
+    "fingerprint": "82c8d4716254c20b9bb15f71c30c3a6f074adebd76648ec34141ca7a4274d533",
+    "as_of": "2026-11-06",
+    "source_ids": [
+      "ad_214",
+      "ad-limit_909",
+      "case_454"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_454",
+      "ad_215",
+      "scope_1299"
+    ],
+    "fingerprint": "471979e344fda912e81acb44c7fa4297d5326acf29d0d37858c4f6eabb14fdcc",
+    "as_of": "2026-11-06",
+    "source_ids": [
+      "ad_215",
+      "ad-limit_910",
+      "case_454"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_455",
+      "ad_216",
+      "scope_1301"
+    ],
+    "fingerprint": "87e4f7b07770962cd657a18a3fae9cdbf3eeff3c516f558c64f4e2763782d871",
+    "as_of": "2026-11-19",
+    "source_ids": [
+      "ad_216",
+      "ad-limit_921",
+      "case_455"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_455",
+      "ad_217",
+      "scope_1301"
+    ],
+    "fingerprint": "482e216435da114e9182a191be0eb9b8c2002ba7253aad0cba21f6f6287218b2",
+    "as_of": "2026-11-19",
+    "source_ids": [
+      "ad_217",
+      "ad-limit_922",
+      "case_455"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_456",
+      "ad_194",
+      "scope_1303"
+    ],
+    "fingerprint": "1b9a5026cdf2820b930ce48b2a0fc1d93dcd487f8b80ec7a1d1ea9beb581289b",
+    "as_of": "2026-03-26",
+    "source_ids": [
+      "ad_194",
+      "video-segment_525",
+      "video-segment_526",
+      "video-segment_527",
+      "ad-limit_790",
+      "case_456"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2269",
+        "start_ms": 7800,
+        "end_ms": 12000,
+        "source_ids": [
+          "video-segment_525",
+          "video-segment_526",
+          "video-segment_527"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_456",
+      "ad_195",
+      "scope_1303"
+    ],
+    "fingerprint": "813e970a6964a1997f9e6170ff91fad140134471752a7802017f6ee22a9fc442",
+    "as_of": "2026-03-26",
+    "source_ids": [
+      "ad_195",
+      "video-segment_528",
+      "video-segment_529",
+      "video-segment_530",
+      "ad-limit_789",
+      "case_456"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2268",
+        "start_ms": 0,
+        "end_ms": 5200,
+        "source_ids": [
+          "video-segment_528",
+          "video-segment_529",
+          "video-segment_530"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_457",
+      "ad_167",
+      "scope_189"
+    ],
+    "fingerprint": "4fa8c51575fec36c31bbe7e72540ff94933c2a44626f980f2cd689bdf87ef2b0",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_167",
+      "ad-limit_706",
+      "case_457"
+    ],
+    "review_status": "approved_with_crop",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_457",
+      "ad_71",
+      "scope_189"
+    ],
+    "fingerprint": "4f3b3c0b8fa91bab0e1687f286fb4d280c00e925b19d6c5c13f582e82016f72a",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_71",
+      "ad-limit_705",
+      "case_457"
+    ],
+    "review_status": "approved_with_crop",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_459",
+      "ad_24",
+      "scope_1306"
+    ],
+    "fingerprint": "47d9301c767ee41c8b896ceae042468eb0561dcaed2ddce5a419ba4fae10042d",
+    "as_of": "2026-02-22",
+    "source_ids": [
+      "ad_24",
+      "ad-limit_701",
+      "case_459"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_459",
+      "ad_25",
+      "scope_1306"
+    ],
+    "fingerprint": "6517b1c8a2d3ee4147bb86c21c00e7f35a93d28884847b0f84a52c363b517b8f",
+    "as_of": "2026-02-22",
+    "source_ids": [
+      "ad_25",
+      "case_459"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_513",
+      "ad_101",
+      "scope_1323"
+    ],
+    "fingerprint": "1d349ccd7dd12ec986d7d9d3eb072a588dc0a42f0dc3d448ffdebea72c52e988",
+    "as_of": "2026-07-24",
+    "source_ids": [
+      "ad_101",
+      "ad-limit_656",
+      "case_513"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_513",
+      "ad_102",
+      "scope_1323"
+    ],
+    "fingerprint": "5c9010e03af2c991938cd595a8185881c05af783ea644639a20ebfa6a8b52ed8",
+    "as_of": "2026-07-24",
+    "source_ids": [
+      "ad_102",
+      "ad-limit_659",
+      "case_513"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_516",
+      "ad_09",
+      "scope_1325"
+    ],
+    "fingerprint": "09f89edf9702411fb29dcb5ee38f80b7a9a613dfb220da686a149b7fdee30aca",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_09",
+      "case_516"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_516",
+      "ad_11",
+      "scope_1325"
+    ],
+    "fingerprint": "884ec73570f40e304a57c48630160011c19802d4ae1c1c497863993ee74d26d8",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_11",
+      "case_516"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_536",
+      "ad_204",
+      "scope_1333"
+    ],
+    "fingerprint": "2263fdaf41c0091c8c11dca7a452b3007aac5d32f9e3ff6e0479fb7ee69d39c7",
+    "as_of": "2026-10-23",
+    "source_ids": [
+      "ad_204",
+      "video-segment_585",
+      "video-segment_586",
+      "video-segment_587",
+      "ad-limit_850",
+      "case_536"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2310",
+        "start_ms": 20700,
+        "end_ms": 24500,
+        "source_ids": [
+          "video-segment_585",
+          "video-segment_586",
+          "video-segment_587"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_536",
+      "ad_205",
+      "scope_1333"
+    ],
+    "fingerprint": "3cce1b21b02c6c9cc41c22a0ff8a7900fee561bb9b32f57710244c88fa617755",
+    "as_of": "2026-10-23",
+    "source_ids": [
+      "ad_205",
+      "video-segment_588",
+      "video-segment_589",
+      "video-segment_590",
+      "ad-limit_849",
+      "case_536"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2309",
+        "start_ms": 21000,
+        "end_ms": 25800,
+        "source_ids": [
+          "video-segment_588",
+          "video-segment_589",
+          "video-segment_590"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_570",
+      "ad_12",
+      "scope_1335"
+    ],
+    "fingerprint": "c54e90d503d2344918305d3df6f6e74d6573c79f2eda813cbaf65d2b7ac8bb24",
+    "as_of": "2026-06-04",
+    "source_ids": [
+      "ad_12",
+      "ad-limit_632",
+      "case_570"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_570",
+      "ad_13",
+      "scope_1335"
+    ],
+    "fingerprint": "20e9c6980604e011b698231ee20aa93be34113509bc386aca853323c1912a13b",
+    "as_of": "2026-06-04",
+    "source_ids": [
+      "ad_13",
+      "video-segment_460",
+      "video-segment_461",
+      "video-segment_462",
+      "video-segment_499",
+      "ad-limit_635",
+      "case_570"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2312",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_460",
+          "video-segment_461",
+          "video-segment_462",
+          "video-segment_499"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_572",
+      "ad_131",
+      "scope_1337"
+    ],
+    "fingerprint": "82d2beac91ebe2a263e6602f70f8e80bcb581902cd95ecaf2006757e57378a40",
+    "as_of": "2026-08-27",
+    "source_ids": [
+      "ad_131",
+      "case_572"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_572",
+      "ad_132",
+      "scope_1337"
+    ],
+    "fingerprint": "9a4a62590eec921ff413d9b6328169240c666737669aa1b6e225fa5c48aa2296",
+    "as_of": "2026-08-27",
+    "source_ids": [
+      "ad_132",
+      "case_572"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_579",
+      "ad_210",
+      "scope_1342"
+    ],
+    "fingerprint": "6d9357a97cf7b6850194df69dd33d5a51e51018b977051695e7579e9918e6290",
+    "as_of": "2026-02-20",
+    "source_ids": [
+      "ad_210",
+      "ad-limit_886",
+      "case_579"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_579",
+      "ad_211",
+      "scope_1342"
+    ],
+    "fingerprint": "7bc41d21db15c5182ab449ef6c327e369e1d7a2cbc5a94a5fc3acb65b4cc6f20",
+    "as_of": "2026-02-20",
+    "source_ids": [
+      "ad_211",
+      "ad-limit_885",
+      "case_579"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_581",
+      "ad_67",
+      "scope_1344"
+    ],
+    "fingerprint": "7b74cd8183024153dc82ea4169a28612a0e6281bb9c26b302580abd981011361",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_67",
+      "case_581"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_581",
+      "ad_68",
+      "scope_1344"
+    ],
+    "fingerprint": "c66dfb3859f130d388bdb7641dc6894ced4b8b6e5be1aab8699df3c04bef1cbc",
+    "as_of": "2026-12-18",
+    "source_ids": [
+      "ad_68",
+      "case_581"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_588",
+      "ad_218",
+      "scope_1353"
+    ],
+    "fingerprint": "f0f43f0c406579543a0f6744c8eed20a8908379e46200f49afb162cc999b02e5",
+    "as_of": "2026-09-25",
+    "source_ids": [
+      "ad_218",
+      "ad-limit_934",
+      "case_588"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_588",
+      "ad_219",
+      "scope_1353"
+    ],
+    "fingerprint": "b5e26d8a1350b96e7e3b0ff437275b4656f96218a5dccff70395dfc3084d43f6",
+    "as_of": "2026-09-25",
+    "source_ids": [
+      "ad_219",
+      "ad-limit_933",
+      "case_588"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_595",
+      "ad_71",
+      "scope_1355"
+    ],
+    "fingerprint": "2ff8cb14248b129ed03b1f3a20381f6a3518f9e5e9f4c00a5e2b590fe933228b",
+    "as_of": "2026-05-21",
+    "source_ids": [
+      "ad_71",
+      "case_595"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_595",
+      "ad_72",
+      "scope_1356"
+    ],
+    "fingerprint": "bdc6757512e1169c13cb89c568e3dacca7c8808a0cab704ec0d7f3cf7df95e31",
+    "as_of": "2026-05-21",
+    "source_ids": [
+      "ad_72",
+      "case_595"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_599",
+      "ad_58",
+      "scope_1358"
+    ],
+    "fingerprint": "a55012e4594a8be6a4d559a1980fc4e770003194a16ff1ab6a9e22d52280f41c",
+    "as_of": "2026-04-09",
+    "source_ids": [
+      "ad_58",
+      "case_599"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_599",
+      "ad_61",
+      "scope_1358"
+    ],
+    "fingerprint": "5da71223b168ddaa17b6153a03214daf7d7447528be5b1fe7ec14ae6f4811136",
+    "as_of": "2026-04-09",
+    "source_ids": [
+      "ad_61",
+      "case_599"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_610",
+      "ad_123",
+      "scope_1369"
+    ],
+    "fingerprint": "81818151f2f2eaffe906b499bdf85ceac073b404fb45bd969152000a4a6cd1b0",
+    "as_of": "2026-06-19",
+    "source_ids": [
+      "ad_123",
+      "case_610"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_610",
+      "ad_124",
+      "scope_1369"
+    ],
+    "fingerprint": "ca7b6429240f23f9af03bb870d911ad746f37813e43498783e51f12a86b636e1",
+    "as_of": "2026-06-19",
+    "source_ids": [
+      "ad_124",
+      "case_610"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_612",
+      "ad_196",
+      "scope_1371"
+    ],
+    "fingerprint": "dd59e3cf107cd72389d24a4c5920d5defc688369ba2548d665b67eaaf22130f2",
+    "as_of": "2026-03-13",
+    "source_ids": [
+      "ad_196",
+      "video-segment_540",
+      "video-segment_541",
+      "video-segment_542",
+      "ad-limit_801",
+      "case_612"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2360",
+        "start_ms": 1700,
+        "end_ms": 5400,
+        "source_ids": [
+          "video-segment_540",
+          "video-segment_541",
+          "video-segment_542"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_612",
+      "ad_197",
+      "scope_1371"
+    ],
+    "fingerprint": "51fb14b4a7ae302ac450e14c21e449e08b84951c13c7b6183863ae74f6286d04",
+    "as_of": "2026-03-13",
+    "source_ids": [
+      "ad_197",
+      "video-segment_537",
+      "video-segment_538",
+      "video-segment_539",
+      "ad-limit_802",
+      "case_612"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2361",
+        "start_ms": 7200,
+        "end_ms": 11600,
+        "source_ids": [
+          "video-segment_537",
+          "video-segment_538",
+          "video-segment_539"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_614",
+      "ad_21",
+      "scope_1373"
+    ],
+    "fingerprint": "e31b6f46dde697df6cf35e46666c33a717ed9c10aba9ae2e74eb33fdbcf8639c",
+    "as_of": "2026-12-11",
+    "source_ids": [
+      "ad_21",
+      "video-segment_463",
+      "video-segment_464",
+      "video-segment_465",
+      "video-segment_500",
+      "ad-limit_680",
+      "case_614"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2363",
+        "start_ms": 0,
+        "end_ms": 6059,
+        "source_ids": [
+          "video-segment_463",
+          "video-segment_464",
+          "video-segment_465",
+          "video-segment_500"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_614",
+      "ad_23",
+      "scope_1373"
+    ],
+    "fingerprint": "5fffda7fc642cbbf6a6c20c5e9444dddea24044dbc86ffd9bdab344739d83cf5",
+    "as_of": "2026-12-11",
+    "source_ids": [
+      "ad_23",
+      "video-segment_466",
+      "video-segment_467",
+      "video-segment_501",
+      "ad-limit_683",
+      "case_614"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2364",
+        "start_ms": 0,
+        "end_ms": 10005,
+        "source_ids": [
+          "video-segment_466",
+          "video-segment_467",
+          "video-segment_501"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_625",
+      "ad_75",
+      "scope_1375"
+    ],
+    "fingerprint": "5f940344daa77acb1913de8628535cb50a28b1d412257716acd44e7677f918c7",
+    "as_of": "2026-04-24",
+    "source_ids": [
+      "ad_75",
+      "ad-limit_695",
+      "case_625"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_625",
+      "ad_76",
+      "scope_1375"
+    ],
+    "fingerprint": "5f7fb1cd4f162f51aaf2beb729736e92bc47ea00e90688357f818e9f30ce6b1f",
+    "as_of": "2026-04-24",
+    "source_ids": [
+      "ad_76",
+      "ad-limit_692",
+      "case_625"
+    ],
+    "review_status": "approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_627",
+      "ad_202",
+      "scope_1377"
+    ],
+    "fingerprint": "58ed1b5eb30629b482be32fd8967008467a3a7b926a16f17618ff20e41fc48b1",
+    "as_of": "2026-11-13",
+    "source_ids": [
+      "ad_202",
+      "video-segment_573",
+      "video-segment_574",
+      "video-segment_575",
+      "ad-limit_837",
+      "case_627"
+    ],
+    "review_status": "not_approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2369",
+        "start_ms": 2700,
+        "end_ms": 6200,
+        "source_ids": [
+          "video-segment_573",
+          "video-segment_574",
+          "video-segment_575"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_627",
+      "ad_203",
+      "scope_1377"
+    ],
+    "fingerprint": "a2d7ad0d8aa73002942cf57f981a403985dd30b547314f7de2d1838a133e039e",
+    "as_of": "2026-11-13",
+    "source_ids": [
+      "ad_203",
+      "video-segment_576",
+      "video-segment_577",
+      "video-segment_578",
+      "ad-limit_838",
+      "case_627"
+    ],
+    "review_status": "approved",
+    "windows": [
+      {
+        "delivery_id": "delivery_2370",
+        "start_ms": 8700,
+        "end_ms": 11600,
+        "source_ids": [
+          "video-segment_576",
+          "video-segment_577",
+          "video-segment_578"
+        ]
+      }
+    ]
+  },
+  {
+    "key": [
+      "case_638",
+      "ad_188",
+      "scope_1453"
+    ],
+    "fingerprint": "b6cf5d04cef573e6b4eb69b6e7aaba442a9e319461f950c59a81b65bfaff05f9",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_188",
+      "case_638"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_638",
+      "ad_71",
+      "scope_1453"
+    ],
+    "fingerprint": "fd3e026385dd3885adc6a7a59f941a058e14da22ad729780e7cdaffcf1db66a5",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_71",
+      "case_638"
+    ],
+    "review_status": "approved_with_crop",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_639",
+      "ad_188",
+      "scope_1455"
+    ],
+    "fingerprint": "fe0e7a289d453656b36897ab8613c7b7cdce46bc2907000c96b5d3e9be872125",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_188",
+      "case_639"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  },
+  {
+    "key": [
+      "case_639",
+      "ad_71",
+      "scope_1455"
+    ],
+    "fingerprint": "36e5717c2f0e6ca6a5ae63c2cccd2c17ff14c9f631125af5a3dc7818d33d4d96",
+    "as_of": "2026-05-22",
+    "source_ids": [
+      "ad_71",
+      "case_639"
+    ],
+    "review_status": "not_approved",
+    "windows": []
+  }
+]
