@@ -9,7 +9,7 @@ A marketing budget-allocation system evaluated across **30 client campaigns** an
 
 ---
 
-## 1. Plain-English Mental Model (No Ad-Tech Context Needed)
+## 1. Problem Statement
 
 Think of a marketing agency on budget-review day: each client has remaining ad dollars and several ads running across different cities, platforms, and audiences. The system decides **which ads to fund, where to run them, how many dollars each gets, and what to fix or A/B test next**.
 
