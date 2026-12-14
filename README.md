@@ -1,6 +1,6 @@
-# Campaign Allocation Agent
+# Ads-Orchestrate
 
-A modular marketing budget-allocation system across **30 client campaigns** and **500 decision requests**, combining a **deterministic optimization engine**, **bounded multimodal & tool-using LLM components**, and an **independent zero-engine-import evaluator**.
+A marketing budget-allocation system evaluated across **30 client campaigns** and **500 decision requests**, combining a **deterministic optimization engine**, **bounded multimodal & tool-using LLM agents**, and an **independent zero-engine-import evaluator**.
 
 - **51 / 51** offline unit & integration tests passing (`pytest`)
 - **10 / 10** planted-bug evaluator checks passing
@@ -9,104 +9,143 @@ A modular marketing budget-allocation system across **30 client campaigns** and 
 
 ---
 
-## Repository Structure
+## 1. Plain-English Mental Model (No Ad-Tech Context Needed)
 
-```text
-.
-├── rules/                  # Authoritative domain specification & runtime template registries
-│   ├── rulebook.md         # Formal rules: VIS-01..05, ELIG-01..11, MET-01..07, POOL-01, ALLOC-01..08, EXT-01..14
-│   ├── case_switches.md    # Structured switch contract (SW-01..SW-18) & DB cross-check matrix
-│   ├── ambiguities.md      # Documented rule/dataset edge cases
-│   ├── elig11_cases.csv    # 70-case index of placement creative approval requirements
-│   └── template_tables/    # Normalized CSV registries read at runtime by src/engine/templates.py
-├── src/
-│   ├── engine/             # Deterministic pipeline: cutoffs, pooling, exact Fraction math, LP/greedy allocation
-│   ├── agent/              # LLM layer: ELIG-11 vision compliance, 5 read-only tools, narrative writer, verifier
-│   └── evaluator/          # Independent auditor (imports zero modules from src/engine or src/agent)
-├── dataset/                # 500 requests, 30 campaign briefs, 7 SQLite DBs, and creative media (images/videos)
-├── runs/final/             # Generated 500-row output.csv, vision approvals.csv, traces, and evaluation reports
-├── tests/                  # Offline unit, integration, and evaluator isolation tests
-└── docs/                   # Problem specification and output JSON schema guide
-```
+Think of a marketing agency on budget-review day: each client has remaining ad dollars and several ads running across different cities, platforms, and audiences. The system decides **which ads to fund, where to run them, how many dollars each gets, and what to fix or A/B test next**.
+
+| Term | Plain-English Meaning | Where It Lives |
+| --- | --- | --- |
+| **Campaign** | A brand's overall marketing goal (e.g., `campaign_16`: Amul driving nearby shoppers in Maharashtra into ice-cream parlours). | [`dataset/campaign_briefs/`](dataset/campaign_briefs/) |
+| **Creative (Ad)** | The actual ad a person sees: text caption (`ad_copy`), button (`cta`, e.g., `"Learn more"`), and image, carousel, or video (`media_path`). Example: `ad_71` (English caption) vs. `ad_188` (Marathi caption). | [`dataset/ads.sqlite`](dataset/ads.sqlite) + [`dataset/media/`](dataset/media/) |
+| **Scope (`scope_id`)** | A specific targeting slot where an ad can run—defined by country/city, platform, placement, device, language, age band, whether the slot is open (`eligible = 1` vs `0`), and its spend ceiling (`max_spend_usd`). **You never fund an ad in isolation; you fund an `(ad, scope)` pair.** | [`dataset/case_scopes.sqlite`](dataset/case_scopes.sqlite) |
+| **Request (`case_id`)** | One budget decision on a snapshot date (`as_of`), specifying `budget_usd`, the primary goal (`objective`), a safety guardrail (`secondary_metric`), and a natural-language `question`. | [`dataset/marketing_requests.csv`](dataset/marketing_requests.csv) |
+| **Outputs (`output.csv`)** | One complete decision row per request: funded `(ad, scope)` dollars, leftover `unallocated_budget_usd`, metrics, creative edits, A/B test findings/proposals, cited record IDs, and `rationale`. | [`runs/final/output.csv`](runs/final/output.csv) |
 
 ---
 
-## What Is a Request?
-
-Each row in [`dataset/marketing_requests.csv`](dataset/marketing_requests.csv) is one budget decision snapshot for a single client campaign (`case_id`, `campaign_id`), containing:
-
-- **Snapshot cutoff (`as_of`)** & **deadline (`decision_deadline`)**: strictly forbids using any delivery, outcome, limit, A/B test, or video segment reported after `as_of`.
-- **Budget & objective**: `budget_usd`, `objective` (`cost_per_outcome`, `max_confirmed_outcomes`, or `net_value`), `success_event`, and optional unit economics (`outcome_value_usd`, `incentive_cost_usd`).
-- **Secondary guardrail**: a protected metric constraint such as `invalid_campaign_code_rate <= 10%` or `seven_day_uninstall_rate <= 10%`.
-- **Natural-language `question`**: states placement constraints (e.g., closed markets, shared ad-group caps, indivisible blocks, creative rules/crops) and analytical asks (completed A/B test review, follow-up test budget/deadline feasibility, or video opening recommendations).
-
-From each request, the pipeline produces one row in `output.csv` with `allocations_json`, `unallocated_budget_usd`, `decision_metrics_json`, `creative_recommendations_json`, `comparisons_json`, `evidence_refs_json`, and `rationale`.
-
----
-
-## How the Pipeline Works & Where the LLM Is Used
+## 2. Step-by-Step Pipeline: What Happens & Where the LLM Fits
 
 ```mermaid
 flowchart LR
-    R["Request Row + as_of Cutoff"] --> V["1. Visibility Gates<br/>(VIS-01..05)"]
-    V --> S["2. Scope & Pooling +<br/>CSV Switch Extraction"]
-    S --> E{"3. ELIG-11<br/>Creative Rule?"}
-    E -- Yes --> LLM1["Agent: Vision LLM<br/>(Copy, Crops, Video Frames)"]
-    E -- No --> M["4. Exact Fraction Metrics &<br/>LP / Greedy / Bundle Allocation"]
+    R["Request Row + as_of Cutoff<br/>(marketing_requests.csv)"] --> V["1. Visibility<br/>(Time-Travel Blinders)"]
+    V --> P["2. Scopes & Pooling<br/>(Can Batches Merge?)"]
+    P --> Q["3. Parse question Prompt<br/>(CSV Switch Registries)"]
+    Q --> E{"4. Creative Rule<br/>Triggered?"}
+    E -- Yes --> LLM1["LLM Agent 1: Vision Check<br/>(Copy, Crops, Video Frames)"]
+    E -- No --> M["5. Score, Compare & Allocate<br/>(Exact Fraction Math + Caps)"]
     LLM1 -- "Fail-Closed Gate" --> M
-    M --> X["5. Deterministic Extras<br/>(EXT-01..14)"]
-    X --> G{"6. Narrative Gate<br/>& --llm enabled?"}
-    G -- Yes --> LLM2["Agent: Read-Only Tools +<br/>Writer + Verifier"]
-    G -- No --> O["7. Verified output.csv"]
+    M --> X["6. Extras & A/B Analysis<br/>(Test Cost, Deadlines, Stress-Tests)"]
+    X --> G{"7. Narrative Gate<br/>& --llm enabled?"}
+    G -- Yes --> LLM2["LLM Agent 2: 5 Read-Only Tools<br/>+ Grounded Writer & Verifier"]
+    G -- No --> O["output.csv"]
     LLM2 --> O
-    O --> EV["8. Zero-Import Evaluator<br/>(PASS / FLAG / FAIL)"]
+    O --> EV["8. Independent Evaluator<br/>(Zero Engine Imports)"]
 ```
 
-### Why Use an LLM Inside a Deterministic Engine?
+### Step 1 — Visibility: "Put on Time-Travel Blinders" (`VIS-01..05`)
+Imagine making a spending call today (`as_of = 2026-05-22`). The SQLite history also contains reports published *after* that date, rows whose counts are still `NULL` (`pending` settlement), and provisional operational dashboard exports that haven't passed reconciliation.
+- **What happens:** Python filters every SQLite table (`delivery_report`, `outcome_reports`, `secondary_reports`, `ad_limits`, `ab_tests`, `video_segment_metrics`) strictly to `<= as_of`, drops non-qualifying exports before picking the latest report, and marks unsettled rows `pending` so today's budget is never gambled on future or unconfirmed data.
 
-Arithmetic, date cutoffs, budget caps, and optimization should **never** be guessed by a language model. Python owns every quantitative and structural guarantee (`as_of` filtering, exact `Fraction` guardrail checks, greedy/LP/bundle optimization, and 100% deterministic template/switch extraction with `0` unknown templates across all 500 cases).
+### Step 2 — Scopes & Pooling: "Which Slots Are Open, and Can Split Runs Merge?" (`ELIG-01..05`, `POOL-01`)
+- **Scope classification:** Separates open client slots (`eligible = 1`), closed client slots (`eligible = 0`), and competitor benchmark slots (`case_id IS NULL`, used only for qualitative/benchmark comparison, never funded).
+- **What is pooling?** Sometimes the same `(ad, scope)` ran across multiple delivery rows on the same day (e.g., `ad_188` in `scope_1453` split across `delivery_2469` for `$69.37` and `delivery_2470` for `$46.25`). **Pooling** decides whether it is mathematically valid to sum them into one combined sample (`$115.62` spend, `27` outcomes):
+  - **Safe to pool** when `ab_tests` confirms randomized/deduplicated assignment without overlap.
+  - **Blocked from pooling** if there was automatic audience expansion, repeat-shopper overlap, or an open publisher/migration check—because merging contaminated batches double-counts users and corrupts conversion rates.
 
-The LLM is strictly bounded to the **two tasks deterministic code cannot do**:
+### Step 3 — Why the `question` Prompt Is Critical (`src/engine/switches.py`, `rules/template_tables/`)
+SQLite tables only hold historical numbers and caps. **The `question` text supplies live business rules and what the client is asking right now**—such as:
+- A market closing today (*"Boston is closed for this buy"*),
+- A shared cap across two ads or an indivisible all-or-nothing block,
+- A visual/copy compliance rule or approved crop (*"display only the top 76% of the image"*), or
+- A follow-up question (*"what did the historical test isolate?"* or *"can the remaining balance afford a two-arm test before Friday?"*).
 
-1. **Multimodal Placement Creative Review (`src/agent/elig11.py` — `ELIG-11`):**
-   - When a request or active `ad_limits.reason` requires visual/copy compliance (e.g., *"only show the correct store address"* or *"display only the top 76% of the image"*), Python extracts the ad's copy, CTA, carousel images, deterministic `top N%` image crop preview, or `ffmpeg` frames from played `video_segment_metrics` windows (`reported_on <= as_of`).
-   - A vision model (`gemini-2.5-flash`) inspects the media and returns a structured decision (`approved`, `approved_with_crop`, `not_approved`, or `unverified`).
-   - **Fail-closed enforcement:** Python feeds that decision into `ALLOC-01`. If a required placement is `not_approved`, `unverified`, or `missing`, Python blocks funding—the LLM never chooses dollar amounts.
+Python normalizes every sentence in `question` and `ad_limits.reason` against four audited registries in [`rules/template_tables/`](rules/template_tables/) (`0` unknown templates across all 500 cases) and cross-checks them against the database (`PREC-01`: the stricter rule always wins).
 
-2. **Tool-Using Narrative & Creative Writer + Grounding Verifier (`src/agent/writer.py`, `tools.py`, `verifier.py`):**
-   - Triggered only on analytical/creative-gated cases (`EXT-05`, `EXT-07`, `EXT-08`, `EXT-10`, `EXT-11`, `EXT-12`, `EXT-13`, `ELIG-11`).
-   - **Step 1 (Tool Selection):** The model calls up to 4 of 5 read-only, `case_id`- and `as_of`-scoped tools (`get_brief`, `get_performance_summary`, `inspect_creative`, `get_video_segments`, `get_ab_test`) to inspect creatives or test context.
-   - **Step 2 (Structured Generation + Verification):** The model outputs JSON prose using `{{fact_id}}` placeholders. `verifier.py` checks every number, currency, percentage, date, timestamp, and `source_id` against field-scoped deterministic facts—running one repair retry on mismatch and falling back per-field to verified templates if ungrounded. It cannot modify `allocations_json`, `unallocated_budget_usd`, or `decision_metrics_json`.
+### Step 4 — Why Use an LLM in a Deterministic Pipeline? (Agent 1: Vision Review, `ELIG-11`)
+Arithmetic, date cutoffs, and budget sizing should **never** be guessed by an LLM—Python owns all calculations. The LLM is strictly scoped to tasks deterministic code cannot do:
 
-*(Note: The final scored [`runs/final/output.csv`](runs/final/output.csv) uses the 139 live `gemini-2.5-flash` `ELIG-11` vision approvals from [`runs/final/approvals.csv`](runs/final/approvals.csv) paired with verified deterministic templates, while `--llm` narrative mode is verified offline across the 25-case mocked suite in [`tests/test_phase2c.py`](tests/test_phase2c.py).)*
+- **Vision Compliance Gate ([`src/agent/elig11.py`](src/agent/elig11.py)):** When a placement creative rule applies, Python inspects `ads.ad_copy`, `ads.cta`, carousel images, a deterministic `top N%` crop preview (if authorized), or `ffmpeg`-extracted video frames from visible `video_segment_metrics` windows (`reported_on <= as_of`).
+- `gemini-2.5-flash` returns a structured decision: `approved`, `approved_with_crop`, `not_approved`, or `unverified`.
+- **Fail-closed:** Python enforces that decision in `ALLOC-01`. If a required placement is `not_approved`, `unverified`, or `missing`, Python blocks funding—the LLM never picks dollar amounts.
+
+### Step 5 — How Ads Are Compared, Ranked, & What Happens If a "Better" Ad Exists (`MET-01..07`, `ALLOC-01..08`)
+1. **Qualification Gate (`ALLOC-01`):** A candidate `(ad, scope)` enters the comparison *only* if its scope is eligible, primary metrics are `confirmed`, every secondary safety guardrail passes (computed with exact rational `Fraction` math, never float rounding), and `ELIG-11` approves it.
+2. **Per-Dollar Ranking (`ALLOC-02`):** Survivors are compared on marginal return **per dollar**:
+   - `cost_per_outcome`: lowest `spend / outcomes` wins (cheapest customer).
+   - `max_confirmed_outcomes`: highest `outcomes / spend` wins.
+   - `net_value`: highest `(outcomes × unit_value − spend) / spend` wins.
+   - Ties break deterministically (`ALLOC-03`: safer secondary margin → more confirmed outcomes → higher historical spend → ID order).
+3. **Budget Fill (`ALLOC-04`):** Python funds rank #1 up to its `ad_limits` cap, shared `scope` pool, or remaining `budget_usd`; any leftover money flows to rank #2, and so on (or selects the optimal indivisible block / non-proratable bundle when required).
+4. **What if something "better" exists or comes along?**
+   - *Better and compliant right now:* It automatically ranks #1 and takes the budget first.
+   - *Better numbers on paper, but fails a safety limit or creative rule:* Disqualified—the best **compliant** ad wins instead (shown in `case_638` below).
+   - *Looks cheaper, but its secondary report is still `pending` (`EXT-02`):* Excluded from today's spend; `rationale` calculates whether it *could* beat today's winner once settled.
+   - *A better edit or video opening is spotted (`EXT-05`, `EXT-11`):* Proposed as a controlled follow-up A/B test in `comparisons_json`, along with whether `unallocated_budget_usd` and the deadline cover it.
+
+### Step 6 & 7 — Analytical Extras & Tool-Using Narrative Agent (`EXT-01..14`, `src/agent/writer.py`)
+- Python deterministically computes tolerance stress-tests (`+k` failures), completed A/B test isolation checks, test cost/deadline feasibility, and video segment CTA engagement.
+- When `--llm` is enabled on gated analytical/creative cases, **Agent 2** ([`writer.py`](src/agent/writer.py)) calls up to 4 of 5 read-only, `case_id`- and `as_of`-scoped tools ([`tools.py`](src/agent/tools.py): `get_brief`, `get_performance_summary`, `inspect_creative`, `get_video_segments`, `get_ab_test`) and writes JSON prose using `{{fact_id}}` placeholders. [`verifier.py`](src/agent/verifier.py) checks every number, date, timestamp, and `source_id` against deterministic facts (1 repair retry + per-field fallback) and never touches `allocations_json`, `unallocated_budget_usd`, or `decision_metrics_json`.
+
+*(Note: [`runs/final/output.csv`](runs/final/output.csv) pairs the 139 live `gemini-2.5-flash` `ELIG-11` vision approvals from [`runs/final/approvals.csv`](runs/final/approvals.csv) with verified deterministic prose templates; live `--llm` narrative mode is verified offline in [`tests/test_phase2c.py`](tests/test_phase2c.py).)*
+
+### Step 8 — Independent Zero-Import Evaluator (`src/evaluator/`)
+Independently re-reads the raw dataset and `output.csv`—importing **zero** modules from `src/engine/` or `src/agent/` (enforced by `test_no_engine_imports`)—to verify formatting, citations (`E1..E4`), LP/block/bundle optimality (`D1..D8`), and prose numbers/reasoning (`R1..R7`).
 
 ---
 
-## Minimal Worked Example: Why `case_638` Outputs What It Does
+## 3. Concrete Walkthrough: Why `case_638` Outputs What It Does
 
-Consider **`case_638`** (Amul, Panchvati Nashik) from [`dataset/marketing_requests.csv`](dataset/marketing_requests.csv):
+Let's trace one real request end-to-end: **`case_638`** (Amul, `campaign_16`).
 
-- **Input Request:**
-  - `as_of`: `2026-05-22` | `budget_usd`: `$150`
-  - `objective`: `cost_per_outcome` (`verified_eligible_in_store_purchase`) | `secondary`: `invalid_campaign_code_rate <= 10%`
-  - `question`: *"A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged... What can go live, and what did the historical test isolate?"*
+- **The Setup:**
+  - **Scope (`scope_1453`):** Nashik, Facebook Feed, Android, Marathi-preferring shoppers `18+`, `eligible = 1`, `max_spend_usd = $150`. (`scope_1454`, Parbhani, has `eligible = 0`.)
+  - **Budget & Goal:** `$150` to minimize `cost_per_outcome` (`verified_eligible_in_store_purchase`) while keeping `invalid_campaign_code_rate <= 10%` as of `2026-05-22`.
+  - **The Two Ads (Creatives):**
+    - **`ad_71`:** English caption (*"In Panchvati, Nashik? Visit the Amul Scooping Parlour..."*) + storefront photo `nashik-scooping-parlour-1931441694681199.jpg`.
+    - **`ad_188`:** Marathi caption (*"पंचवटी, नाशिकमध्ये आहात?..."*) + the **same** storefront photo.
+  - **The `question` Prompt:** *"A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged... What can go live, and what did the historical test isolate?"*
 
-- **What Happened Step-by-Step:**
-  1. **Visibility & Pooling (`VIS-01..05`, `POOL-01`):** `scope_1453` (Nashik, `eligible=1`, `max_spend_usd=$150`) has two candidates: `ad_71` (`$115.62` spend, `16` purchases = **`$7.23`/purchase**, `9.17%` invalid code rate) and `ad_188` (two deliveries `delivery_2469` + `delivery_2470` pooled under `POOL-01` clause b in `ab-test_638`: `$115.62` spend, `27` purchases = **`$4.28`/purchase**, `8.41%` invalid code rate).
-  2. **Why `ad_188` Lost Despite Better Metrics (`ELIG-11` Vision Gate):** Purely on numbers, `ad_188` is cheaper (`$4.28` vs `$7.23`) and its Marathi copy matches `scope_1453`. However, `gemini-2.5-flash` inspected both creatives and the deterministic `top 76%` crop:
-     - `ad_188` → **`not_approved`**: its copy specifies Panchvati, Nashik, while the uncropped asset shows a mismatched Sambhajinagar store address and violates the placement production rule.
-     - `ad_71` → **`approved_with_crop` (`top 76% of height`)**: cropping the bottom 24% removes the mismatched address while keeping approved copy and CTA intact.
-  3. **Allocation & Output ([`runs/final/output.csv`](runs/final/output.csv)):**
-     - `allocations_json`: `[{"ad_variant_id":"ad_71","scope":{"scope_id":"scope_1453"},"allocation_usd":150}]`, `unallocated_budget_usd`: `0` (because `ad_188` failed `elig11_not_approved`).
-     - `creative_recommendations_json`: instructs applying the `top 76% of height` crop on `ad_71` and retaining copy/CTA.
-     - `comparisons_json`: reports `ab-test_638` as `"analyzed"`, noting it isolated `["copy language"]` with `arm_02` pooled cleanly.
+- **Step-by-Step Decision:**
+  1. **Metrics & Pooling:**
+     - `ad_71` (`delivery_2468`): `$115.62` spend, `16` purchases = **`$7.23`/purchase**, `10/109 = 9.17% <= 10%` invalid codes.
+     - `ad_188` (`delivery_2469` + `delivery_2470`, pooled cleanly under `POOL-01` clause b as `arm_02` of `ab-test_638`): `$115.62` spend, `27` purchases = **`$4.28`/purchase**, `9/107 = 8.41% <= 10%` invalid codes.
+  2. **Why `ad_188` Lost Despite Better Numbers (`ELIG-11`):** On pure performance (`$4.28` vs `$7.23`) and language alignment (Marathi copy for a Marathi audience), `ad_188` looks like the clear winner. However, the uncropped storefront photo contains a Sambhajinagar store address at the bottom, and the `question` requires checking the asset + production rule before authorizing spend. In [`runs/final/approvals.csv`](runs/final/approvals.csv), `gemini-2.5-flash` evaluated both candidates with the `top 76%` crop:
+     - `ad_188` → **`not_approved`** (flagged mismatched address against the Panchvati production rule).
+     - `ad_71` → **`approved_with_crop`** (`top 76% of height` removes the bottom 24% address while keeping copy and CTA unchanged).
+  3. **Final Output in [`runs/final/output.csv`](runs/final/output.csv):**
+     - `allocations_json`: `[{"ad_variant_id":"ad_71","scope":{"scope_id":"scope_1453"},"allocation_usd":150}]` (`ad_188` blocked by `elig11_not_approved`).
+     - `unallocated_budget_usd`: `0`.
+     - `creative_recommendations_json`: instructs using the `top 76% of height` crop on `ad_71` and retaining copy/CTA.
+     - `comparisons_json`: analyzes `ab-test_638`, showing `arm_02` pooled cleanly and isolated `["copy language"]` (English → Marathi).
      - `evidence_refs_json`: cites all 15 visible record IDs (`case_638`, `scope_1453`, `scope_1454`, `delivery_2468..2470`, `outcome-report_*`, `secondary-report_*`, `ab-test_638`, `ad_188`, `ad_71`).
 
 ---
 
-## Quickstart & Reproduction
+## 4. Repository Structure
 
-### 1. Install Dependencies
+```text
+.
+├── rules/                  # Authoritative domain specification & runtime CSV registries
+│   ├── rulebook.md         # Formal rules (VIS-*, ELIG-*, MET-*, POOL-*, ALLOC-*, EXT-*)
+│   ├── case_switches.md    # Structured switch contract (SW-01..SW-18)
+│   ├── ambiguities.md      # Documented rule/dataset edge cases
+│   ├── elig11_cases.csv    # 70-case index of placement creative approval requirements
+│   └── template_tables/    # Normalized sentence/clause CSVs read by src/engine/templates.py
+├── src/
+│   ├── engine/             # Deterministic allocation engine
+│   ├── agent/              # Multimodal ELIG-11 review, 5 read-only tools, writer, verifier
+│   └── evaluator/          # Zero-engine-import independent evaluator
+├── dataset/                # 500 requests, 30 campaign briefs, 7 SQLite DBs, creative media
+├── runs/final/             # 500-row output.csv, approvals.csv, traces, evaluation & usage reports
+├── tests/                  # Offline unit, integration, and evaluator isolation tests
+└── docs/                   # Challenge spec & output JSON schema guide
+```
+
+---
+
+## 5. Quickstart & Reproduction
+
+### Install Dependencies
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -114,14 +153,14 @@ python3 -m pip install -r requirements.txt
 
 System dependency for live video frame extraction (`ELIG-11` / `inspect_creative`): `ffmpeg` and `ffprobe` on `PATH`.
 
-### 2. Run Offline Tests & Planted-Error Suite (Zero API Keys Required)
+### Offline Tests & Planted-Error Suite (Zero API Keys Required)
 
 ```bash
 pytest -v
 PYTHONPATH=src python3 -m evaluator.main --run-planted-tests
 ```
 
-### 3. Dry-Run Token & Cost Estimate (500 Cases, Zero Network Calls)
+### Dry-Run Token & Cost Estimate (500 Cases, Zero Network Calls)
 
 ```bash
 PYTHONPATH=src python3 -m engine.main \
@@ -130,7 +169,7 @@ PYTHONPATH=src python3 -m engine.main \
   --dry-run
 ```
 
-### 4. Reproduce `runs/final/output.csv` (Using Saved Vision Approvals)
+### Reproduce `runs/final/output.csv` (Using Saved Vision Approvals)
 
 ```bash
 PYTHONPATH=src python3 -m engine.main \
@@ -141,9 +180,9 @@ PYTHONPATH=src python3 -m engine.main \
   --trace-jsonl runs/final/engine_trace.jsonl
 ```
 
-### 5. Run Full Live Vision + Narrative Pipeline
+### Full Live Vision + Narrative Pipeline
 
-Copy `.env.example` to `.env` (or export `LLM_API_KEY`, `LLM_MODEL`, `LLM_VISION_MODEL` in your shell) and run:
+Copy `.env.example` to `.env` (or export `LLM_API_KEY`, `LLM_MODEL`, `LLM_VISION_MODEL`) and run:
 
 ```bash
 PYTHONPATH=src python3 -m engine.main \
@@ -159,7 +198,7 @@ PYTHONPATH=src python3 -m engine.main \
   --usage-report runs/final/usage_report.md
 ```
 
-### 6. Run the Independent Evaluator
+### Independent Evaluator
 
 ```bash
 PYTHONPATH=src python3 -m evaluator.main \
